@@ -1,0 +1,329 @@
+
+*** bootrom jz4740 ***
+Processor ID: 0x0ad0024f
+CP0 Config 0: 0x80000082
+CP0 Config 1: 0xbe190c8a
+CP0 Config 2: 0x80000000
+CP0 Config 3: 0x00000000
+CP0 Config 4: 0x00000000
+CP0 Config 5: 0x00000000
+NAND bank0 id: ecd514b67400
+nand_read_pages: 0x00000000 + 0x00000004
+SRAM 0x00000000: 0xffffffff
+SRAM 0x00000200: 0x24030030
+SRAM 0x00000400: 0x8f830008
+SRAM 0x00000600: 0x8e620000
+SRAM 0x00000800: 0x3c06b001
+SRAM 0x00000a00: 0x00a31824
+SRAM 0x00000c00: 0x24a50001
+SRAM 0x00000e00: 0x03e00008
+SRAM 0x00001000: 0x00000000
+SRAM 0x00001200: 0x00000000
+SRAM 0x00001400: 0x00000000
+SRAM 0x00001600: 0x00000000
+SRAM 0x00001800: 0x00000000
+SRAM 0x00001a00: 0x00000000
+SRAM 0x00001c00: 0x00000000
+SRAM 0x00001e00: 0x00000000
+
+
+NAND Secondary Program Loader
+
+Starting U-Boot ...
+start_pbat_adc *** 
+======================= 2020
+
+
+U-Boot 1.1.6 (Jun 30 2009 - 10:12:24)
+
+Board: Ingenic PAVO (CPU Speed 336 MHz)
+DRAM:  64 MB
+Flash:  0 kB
+NAND:2048 MiB
+*** Warning - bad CRC or NAND, using default environment
+
+The BPP is 32
+LCD:PT035TN01 v5 
+PixClock:16800000 LcdClock:56000000
+In:    serial
+Out:   lcd
+Err:   lcd
+no menu keypad and right keypad is on!
+Hit any key to stop autoboot:  1  0 
+
+NAND read: device 0 offset 0x400000, size 0x300000
+ 3145728 bytes read: OK
+## Booting image at 80600000 ...
+   Image Name:   Linux-2.6.24.3
+   Image Type:   MIPS Linux Kernel Image (gzip compressed)
+   Data Size:    1955244 Bytes =  1.9 MB
+   Load Address: 80010000
+   Entry Point:  8035b8e0
+   Verifying Checksum ... OK
+   Uncompressing Kernel Image ... OK
+
+Starting kernel ...
+
+Linux version 2.6.24.3 (xiechen@xiechen-xxjxt) (gcc version 4.1.2) #50 PREEMPT Wed Oct 28 14:59:13 CST 2009
+CPU revision is: 0ad0024f (Ingenic JZRISC)
+CPU clock: 336MHz, System clock: 112MHz, Peripheral clock: 112MHz, Memory clock: 112MHz
+Determined physical RAM map:
+ memory: 04000000 @ 00000000 (usable)
+User-defined physical RAM map:
+ memory: 04000000 @ 00000000 (usable)
+Zone PFN ranges:
+  Normal          0 ->    16384
+Movable zone start PFN for each node
+early_node_map[1] active PFN ranges
+    0:        0 ->    16384
+Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 16256
+Kernel command line: mem=64M console=ttyS0,115200n8 ip=off  ubi.mtd=3 root=ubi0:rootfs  rootfstype=ubifs rw
+Primary instruction cache 8kB, VIPT, 4-way, linesize 32 bytes.
+Primary data cache 8kB, 4-way, VIPT, no aliases, linesize 32 bytes
+Synthesized clear page handler (25 instructions).
+Synthesized copy page handler (44 instructions).
+Synthesized TLB refill handler (20 instructions).
+Synthesized TLB load handler fastpath (32 instructions).
+Synthesized TLB store handler fastpath (32 instructions).
+Synthesized TLB modify handler fastpath (31 instructions).
+PID hash table entries: 256 (order: 8, 1024 bytes)
+Console: colour dummy device 80x25
+console [ttyS0] enabled
+Dentry cache hash table entries: 8192 (order: 3, 32768 bytes)
+Inode-cache hash table entries: 4096 (order: 2, 16384 bytes)
+Memory: 60280k/65536k available (3395k kernel code, 5184k reserved, 796k data, 232k init, 0k highmem)
+Mount-cache hash table entries: 512
+net_namespace: 64 bytes
+NET: Registered protocol family 16
+SCSI subsystem initialized
+usbcore: registered new interface driver usbfs
+usbcore: registered new interface driver hub
+usbcore: registered new device driver usb
+NET: Registered protocol family 2
+Time: jz_clocksource clocksource has been installed.
+IP route cache hash table entries: 1024 (order: 0, 4096 bytes)
+TCP established hash table entries: 2048 (order: 2, 16384 bytes)
+TCP bind hash table entries: 2048 (order: 1, 8192 bytes)
+TCP: Hash tables configured (established 2048 bind 2048)
+TCP reno registered
+Total 4MB memory at 0x3400000 was reserved for IPU
+Power Management for JZ
+io scheduler noop registered
+io scheduler anticipatory registered (default)
+io scheduler deadline registered
+io scheduler cfq registered
+LCDC: PixClock:16800000 LcdClock:56000000
+Console: switching to colour frame buffer device 40x30
+JzSOC onchip RTC installed !!!
+JzSOC: char device family.
+NP1300 power dected registered 1.20
+Jz generic touch screen driver registered 2.00
+JZ4740 SAR-ADC driver registered
+JZ UDC hotplug driver registered
+Serial: 8250/16550 driver $Revision: 1.1.1.1 $ 2 ports, IRQ sharing disabled
+UDC starting monitor thread
+serial8250: ttyS0 at MMIO 0x0 (irq = 9) is a 16550A
+serial8250: ttyS1 at MMIO 0x0 (irq = 8) is a 16550A
+loop: module loaded
+pegasus: v0.6.14 (2006/09/27), Pegasus/Pegasus II USB Ethernet driver
+usbcore: registered new interface driver pegasus
+usbcore: registered new interface driver dm9601
+Linux video capture interface: v2.00
+JzSOC Camera Interface Module (CIM) driver registered
+Ingenic CMOS camera sensor driver registered
+Driver 'sd' needs updating - please use bus_type methods
+NAND device: Manufacturer ID: 0xec, Chip ID: 0xd5 (Samsung NAND 2GiB 3,3V 8-bit)
+Scanning device for bad blocks
+Creating 4 MTD partitions on "NAND 2GiB 3,3V 8-bit":
+0x00000000-0x00200000 : "NOAH U-boot partition 0"
+0x00200000-0x00400000 : "NOAH Serial partition 1"
+0x00400000-0x00800000 : "NOAH Kernel partition 2"
+0x00800000-0x80000000 : "NOAH ROOT FS partition 3"
+UBI: physical eraseblock size:   524288 bytes (512 KiB)
+UBI: logical eraseblock size:    516096 bytes
+UBI: smallest flash I/O unit:    4096
+UBI: VID header offset:          4096 (aligned 4096)
+UBI: data offset:                8192
+UBI: attached mtd3 to ubi0
+UBI: MTD device name:            "NOAH ROOT FS partition 3"
+UBI: MTD device size:            2040 MiB
+UBI: number of good PEBs:        4080
+UBI: number of bad PEBs:         0
+UBI: max. allowed volumes:       128
+UBI: wear-leveling threshold:    256
+UBI: number of internal volumes: 1
+UBI: number of user volumes:     7
+UBI: available PEBs:             196
+UBI: total number of reserved PEBs: 3884
+UBI: number of PEBs reserved for bad PEB handling: 40
+UBI: max/mean erase counter: 17/1
+UBI: background thread "ubi_bgt0d" started, PID 142
+jz-ohci jz-ohci.0: JZ OHCI
+jz-ohci jz-ohci.0: new USB bus registered, assigned bus number 1
+jz-ohci jz-ohci.0: irq 3, io mem 0x13030000
+usb usb1: configuration #1 chosen from 1 choice
+hub 1-0:1.0: USB hub found
+hub 1-0:1.0: 1 port detected
+Initializing USB Mass Storage driver...
+usbcore: registered new interface driver usb-storage
+USB Mass Storage support registered.
+mice: PS/2 mouse device common for all mice
+input: jzkpd as /class/input/input0
+Jz ScanKBD driver load
+JzSOC Watchdog Timer: timer margin 60 sec
+JZ SD/MMC card driver registered
+usbcore: registered new interface driver usbhid
+drivers/hid/usbhid/hid-core.c: v2.6:USB HID core driver
+JzSOC On-Chip I2S controller registered (DAC: DMA(play):2/IRQ34,
+ ADC: DMA(record):3/IRQ35)
+TCP cubic registered
+NET: Registered protocol family 1
+NET: Registered protocol family 17
+RPC: Registered udp transport module.
+RPC: Registered tcp transport module.
+UBIFS: background thread "ubifs_bgt0_0" started, PID 179
+UBIFS: recovery needed
+UBIFS: recovery completed
+UBIFS: mounted UBI device 0, volume 0
+UBIFS: minimal I/O unit size:   4096 bytes
+UBIFS: logical eraseblock size: 516096 bytes (504 KiB)
+UBIFS: file system size:        178569216 bytes (174384 KiB, 170 MiB, 346 LEBs)
+UBIFS: journal size:            10452992 bytes (10208 KiB, 9 MiB, 21 LEBs)
+UBIFS: data journal heads:      1
+UBIFS: default compressor:      LZO
+UBIFS: media format 3, latest format 3
+VFS: Mounted root (ubifs filesystem).
+Freeing unused kernel memory: 232k freed
+Algorithmics/MIPS FPU Emulator v1.5
+init started: BusyBox v1.10.3 (2008-08-26 09:15:05 HKT)
+starting pid 181, tty '': '/etc/init.d/rcS'
+
+mount: mounting tmpfs on /dev/shm failed: No such file or directory
+
+Starting udevd ...
+udevd[210]: lookup_group: specified group 'floppy' unknown
+
+dosfsck 2.11, 12 Mar 2005, FAT32, LFN
+Free cluster summary uninitialized (should be 24618)
+  Auto-setting.
+Performing changes.
+/dev/ubiblock6: 565 files, 253295/277913 clusters
+UBIFS error (pid 232): ubifs_check_node: bad magic 0xffffffff, expected 0x6101831
+UBIFS error (pid 232): ubifs_check_node: bad node at LEB 0:0
+UBIFS error (pid 232): ubifs_read_node: expected node type 6
+mount: mounting ubi0:Settings on /mnt/Settings failed: Structure needs cleaning
+UBIFS: mounted UBI device 0, volume 2
+UBIFS: mounted read-only
+UBIFS: minimal I/O unit size:   4096 bytes
+UBIFS: logical eraseblock size: 516096 bytes (504 KiB)
+UBIFS: file system size:        190955520 bytes (186480 KiB, 182 MiB, 370 LEBs)
+UBIFS: journal size:            10452992 bytes (10208 KiB, 9 MiB, 21 LEBs)
+UBIFS: data journal heads:      1
+UBIFS: default compressor:      LZO
+UBIFS: media format 3, latest format 3
+UBIFS: mounted UBI device 0, volume 3
+UBIFS: mounted read-only
+UBIFS: minimal I/O unit size:   4096 bytes
+UBIFS: logical eraseblock size: 516096 bytes (504 KiB)
+UBIFS: file system size:        412876800 bytes (403200 KiB, 393 MiB, 800 LEBs)
+UBIFS: journal size:            10452992 bytes (10208 KiB, 9 MiB, 21 LEBs)
+UBIFS: data journal heads:      1
+UBIFS: default compressor:      LZO
+UBIFS: media format 3, latest format 3
+UBIFS: background thread "ubifs_bgt0_4" started, PID 233
+UBIFS: mounted UBI device 0, volume 4
+UBIFS: minimal I/O unit size:   4096 bytes
+UBIFS: logical eraseblock size: 516096 bytes (504 KiB)
+UBIFS: file system size:        7225344 bytes (7056 KiB, 6 MiB, 14 LEBs)
+UBIFS: journal size:            4644865 bytes (4536 KiB, 4 MiB, 8 LEBs)
+UBIFS: data journal heads:      1
+UBIFS: default compressor:      LZO
+UBIFS: media format 3, latest format 3
+
+JZ4740 USB Device Controller
+version: 13-Mar-2008
+ gadget: NP1500 USB Storage Device, version: 7 August 2007
+ gadget: Number of LUNs=1
+g_file_storage gadget-lun0: ro=1, file: /etc/backing_file
+
+ifconfig: SIOCGIFFLAGS: No such device
+ifconfig: SIOCGIFFLAGS: No such device
+
+ifconfig: SIOCGIFFLAGS: No such device
+starting pid 339, tty '': '-/bin/sh'
+starting pid 340, tty '': '/bin/nice -n 0 /etc/runOpie'
+# process '-/bin/sh' (pid 339) exited. Scheduling for restart.
+starting pid 358, tty '': '-/bin/sh'
+# Program Builded Time: Jan 24 2009 22:39:18
+
+[31;1m
+	           _             _           _      _           _            _     
+	          ' )    )     /' `\     _--~/'   /' `\       /' `\        /' `\   
+	          //   /'    /'     )   ~  /'   /'     `    /'     )     /'     )  
+	        /'/  /'    /' (___,/'    /'    (____      /'      /'   /'      /'  
+	      /' / /'    /'            /'           )   /'      /'   /'      /'    
+	    /'  //'    /'            /'           /'  /'      /'   /'      /'      
+	(,/'    (_,(,/'            /'    (_____,/'   (_____,/'    (_____,/'        
+[0m
+
+[0m
+[9;0][?33l[?25l *******  case : QT_QWS_NP1000  ****
+Could not read calibration: /mnt/ProgFS/QtPalmtop/Settings/pointercal
+open ts device. mod_try=1 
+*******  case : QT_QWS_OTHER  ****
+the keyboard is ----------TTY-------------------
+lcd 3.5 arg is 0x35 
+lcd 3.5 arg is 0x40 
+lcd 3.5 arg is 0x14 
+lcd 3.5 arg is 0x14 
+full_data=183, half_data scale=300
+timeout
+timeout
+#/sbin/noah_net_power_manager.sh noah_net_valid#
+#result:0
+#
+-----imemodule constructor completely!!!~ 
+rmmod: g_file_storage: No such file or directory
+rmmod: jz4740_udc: No such file or directory
+umount: cannot forcibly umount /mnt/UsrDisk: Invalid argument
+lcd 3.5 arg is 0x1e 
+lcd 3.5 arg is 0x1e 
+full_data=183, half_data scale=200
+------ loadInputMode: libtouch-mode.so , line 70
+----fullpath=/opt/QtPalmtop/plugins/nminputmethod/libtouch-mode.so result=0x       0
+++++++++ show touch-mode widget
+sh: /etc/udev/scripts/mmc_test.sh: No such file or directory
+ubiblk_open: increase use count
+ubiblk_release: decrease use count
+  =======open_dsp=================== -1
+=====================  ???  10
+timeout
+fast wav dsp close !!!!! 
+init success!
+---lineedit: def IMS=0x  17, def IM=0x   1 
+---lineedit: def IMS=0x  17, def IM=0x   1 
+---lineedit: def IMS=0x  17, def IM=0x   1 
+---lineedit: def IMS=0x  17, def IM=0x   1 
+---lineedit: def IMS=0x  17, def IM=0x   1 
+timeout
+timeout
+timeout
+[42;37m XX-µ÷ÊÔ:[0m *********come wbextmsg********************
+
+[42;37m XX-µ÷ÊÔ:[0m init succeed*************!
+
+[42;37m XX-µ÷ÊÔ:[0m enter by desktop********!
+
+---lineedit: def IMS=0x  17, def IM=0x   1 
+[43;37m XX-¾¯¸æ:[0m QObject::connect: Incompatible sender/receiver arguments
+	NMMainfunWidget::clicked(int) --> NECMainWnd::procMainEntryClicked(E_MainfunFlag)
+[42;37m XX-µ÷ÊÔ:[0m ##########cursor top Y:31, cursor bot Y:49#########
+
+lcd 3.5 arg is 0x0 
+lcd 3.5 arg is 0x1e 
+lcd 3.5 arg is 0x1e 
+full_data=183, half_data scale=200
+ =======open_dsp=================== -1
+=====================  ???  10
+timeout
+fast wav dsp close !!!!! 
